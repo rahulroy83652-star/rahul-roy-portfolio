@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rahul Roy's analytics portfolio. Explore projects in Power BI, SQL, Excel and applied AI, informed by seven years in technical operations and product support.">
+<meta name="theme-color" content="#101210">
+<title>Rahul Roy � Data Analyst Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#101210;--surface:#191d19;--text:#f3f5ed;--muted:#b5bdb3;--accent:#d0fb83;--line:#353e34}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6rem}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:hover{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.wrap{width:min(1120px,calc(100% - 3rem));margin:auto}
+.skip{position:absolute;left:1rem;top:-10rem;background:var(--accent);color:var(--bg);z-index:3;padding:.5rem 1rem}
+.skip:focus{top:1rem}
+header{position:sticky;top:0;z-index:2;background:#101210f7;border-bottom:1px solid var(--line)}
+nav,.footer,.actions{display:flex;align-items:center;gap:clamp(.7rem,2.6vw,2rem);flex-wrap:wrap}
+nav{min-height:4rem}
+nav a{text-decoration:none;font-size:.9rem}
+.brand{margin-right:auto;font-weight:750}
+.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:3rem;align-items:center;padding-block:clamp(4rem,10vw,9rem)}
+.eyebrow,.tag{font:700 .75rem/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.06}
+h1{font-size:clamp(3.3rem,8.3vw,7.6rem);letter-spacing:-.085em;margin:.65rem 0 1.5rem}
+h1 span{color:var(--accent);display:block}
+h2{font-size:clamp(2.5rem,6vw,4.6rem);letter-spacing:-.065em;margin:.4rem 0 1rem}
+h3{font-size:clamp(1.5rem,3vw,2.25rem);letter-spacing:-.035em;margin:.45rem 0 .7rem}
+p{color:var(--muted)}
+.lead{font-size:clamp(1rem,2vw,1.22rem);max-width:52ch}
+.actions{margin-top:1.65rem}
+.button{display:inline-block;border-radius:100px;border:1px solid var(--line);padding:.65rem 1.15rem;text-decoration:none;font-weight:650}
+.primary{color:#151b10;background:var(--accent);border-color:var(--accent)}
+.primary:hover{color:#151b10;background:#e5ffb9}
+figure{margin:0;background:radial-gradient(ellipse at 85% 15%,#2b3c25,var(--surface) 74%);border:1px solid var(--line);border-radius:1.5rem;padding:clamp(1.4rem,3vw,2.3rem)}
+figcaption{font-size:1.1rem;font-weight:700;line-height:1.3;margin:.5rem 0 1.6rem}
+.bar-row{margin-bottom:1rem;color:var(--muted);font-size:.9rem}
+.bar-row div{display:flex;justify-content:space-between;gap:.5rem;margin-bottom:.35rem}
+.bar-row strong{color:var(--text)}
+.bar{display:block;width:var(--width);height:.8rem;border-radius:1rem;background:var(--accent)}
+.secondary-bar{background:#879989}
+.figure-link{display:inline-block;margin-top:.5rem;font-size:.9rem}
+section{padding-block:clamp(3rem,7vw,6rem);border-top:1px solid var(--line)}
+.section-head{margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.card{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;background:var(--surface);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1.2rem,3vw,2rem)}
+.card h3{margin-bottom:.25rem}
+.card p:last-of-type{margin-bottom:.8rem}
+.card a{margin-top:auto;font-weight:650}
+.feature{grid-column:1/-1;background:#222c1c}
+.stat{color:var(--accent);font-weight:700}
+.more{margin-top:1rem;border:1px solid var(--line);border-radius:1.25rem;padding:1rem 1.25rem}
+summary{cursor:pointer;font-weight:700}
+.more .grid{margin-top:1rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.25rem,5vw,4rem)}
+.about article+article{margin-top:1.6rem}
+.about h3{font-size:1.35rem}
+.about .tag{display:block;margin-top:.45rem}
+.stack{padding:0;list-style:none;margin:1.2rem 0 0}
+.stack li{padding:.65rem 0;border-top:1px solid var(--line);color:var(--muted)}
+.stack strong{color:var(--text)}
+footer{border-top:1px solid var(--line);padding:1.5rem 0;font-size:.9rem}
+.footer p{margin-right:auto}
+@media(max-width:760px){.hero,.about{grid-template-columns:1fr}.hero{gap:2rem}.grid{grid-template-columns:1fr}}
+@media(max-width:380px){.wrap{width:calc(100% - 2rem)}nav{gap:.65rem}nav a{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="wrap" aria-label="Main navigation">
+<a class="brand" href="#home">Rahul Roy</a>
+<a href="#work">Work</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<div class="wrap">
+<div class="hero" id="home">
+<div>
+<p class="eyebrow">Rahul Roy � Data Analyst � Kolkata</p>
+<h1>From operations <span>to analytics.</span></h1>
+<p class="lead">I spent 7+ years in technical operations and product support. Today I use SQL, Excel, Power BI and Python to answer questions about sales, profitability and performance.</p>
+<div class="actions">
+<a class="button primary" href="#work">Explore my projects</a>
+<a class="button" href="#contact">Get in touch</a>
+</div>
+</div>
+<figure>
+<figcaption><span class="tag">Excel case study</span><br>Average ticket by order type</figcaption>
+<div class="bar-row"><div><span>Combo orders</span><strong>?544</strong></div><span class="bar" style="--width:100%" aria-hidden="true"></span></div>
+<div class="bar-row"><div><span>Single orders</span><strong>?313</strong></div><span class="bar secondary-bar" style="--width:57.54%" aria-hidden="true"></span></div>
+<p>Both order types had a gross margin of about 51%.</p>
+<a class="figure-link" href="#food-service">Read the food service case study </a>
+</figure>
+</div>
+<section id="work" aria-labelledby="work-title">
+<div class="section-head"><h2 id="work-title">Selected work.</h2><p>Portfolio projects in business intelligence, SQL, Excel and applied AI.</p></div>
+<div class="grid">
+<article class="card feature">
+<p class="tag">Power BI � DAX � Power Query</p>
+<h3>NorthPeak Retail</h3>
+<p>Built a four-page dashboard to examine sales, profitability and delivery across about 48,900 records. Compared margins across discount levels and compared customer ratings for late and on-time orders.</p>
+<p class="stat">Profit margin fell from 28% without a discount to 10% at a 20% discount.</p>
+<a href="https://github.com/rahulroy83652-star/NorthPeak-Retail-PowerBI-Dashboard">View NorthPeak Retail on GitHub ?</a>
+</article>
+<article class="card" id="food-service">
+<p class="tag">Excel � PivotTables � Slicers</p>
+<h3>Food Service Combo Performance</h3>
+<p>Analyzed 360 orders across three branches. Built a dashboard that compares combo and single orders by branch, shift and category.</p>
+<p class="stat">Combos accounted for 24% of orders. Plant 1 had the lowest combo share at 14%.</p>
+<a href="https://github.com/rahulroy83652-star/food-service-business-analytics-excel">View the Excel dashboard on GitHub ?</a>
+</article>
+<article class="card">
+<p class="tag">SQL � Relational modeling</p>
+<h3>Customer Insights Database</h3>
+<p>Designed a four-table relational database with 220K+ records. Used joins and aggregations to calculate seven KPIs and identify high-value customers and top-performing categories.</p>
+<a href="https://github.com/rahulroy83652-star/retail-insights-sql">View the SQL analysis on GitHub ?</a>
+</article>
+<article class="card">
+<p class="tag">Python � Streamlit � MySQL � Gemini</p>
+<h3>Natural Language to SQL</h3>
+<p>Built an app that turns plain-English questions into SQL for a MySQL loans database. It uses the database schema as context and shows the generated query alongside the results.</p>
+<a href="https://github.com/rahulroy83652-star/natural-language-to-sql">View the app on GitHub ?</a>
+</article>
+<article class="card">
+<p class="tag">Power BI � DAX � Data modeling</p>
+<h3>Adventure Works Executive Dashboard</h3>
+<p>Built a four-page dashboard with eight tables, 77K+ records and 50+ DAX measures. Added dynamic Top N analysis to explore sales, returns and customer segments.</p>
+<a href="https://github.com/rahulroy83652-star/AdventureWorks-Sales-PowerBI-Dashboard">View Adventure Works on GitHub ?</a>
+</article>
+</div>
+<details class="more">
+<summary>Two more projects</summary>
+<div class="grid">
+<article class="card">
+<p class="tag">SQL � Window functions</p>
+<h3>Sales Trend Analyzer</h3>
+<p>Analyzed 145K+ sales records to track monthly revenue and month-over-month growth across products and regions.</p>
+<a href="https://github.com/rahulroy83652-star/sales-trend-analyzer-sql">View the sales queries on GitHub ?</a>
+</article>
+<article class="card">
+<p class="tag">Python � Pandas</p>
+<h3>Customer Sales Data Cleaning</h3>
+<p>Prepared a 669-row dataset for analysis by handling missing values and duplicates, standardizing fields and validating the results.</p>
+<a href="https://github.com/rahulroy83652-star/data-cleaning-python">View the cleaning project on GitHub ?</a>
+</article>
+</div>
+</details>
+</section>
+<section id="experience" aria-labelledby="experience-title">
+<div class="about">
+<div>
+<h2 id="experience-title">Experience.</h2>
+<article>
+<h3>Maintenance and Troubleshooting</h3>
+<p>Clear Point Instrumentation Sdn. Bhd. � Malaysia</p>
+<p class="tag">Aug 2019 - Mar 2025</p>
+<p>Diagnosed equipment malfunctions and built Excel reports with PivotTables and charts to help supervisors track performance and downtime trends.</p>
+</article>
+<article>
+<h3>Executive Product Specialist</h3>
+<p>Hearing Plus � Mumbai, India</p>
+<p class="tag">Jul 2017 - Jul 2019</p>
+<p>Delivered product trials and fittings, advised customers on suitable solutions, and provided product support.</p>
+</article>
+</div>
+<div>
+<h3>Analytics toolkit</h3>
+<ul class="stack">
+<li><strong>SQL</strong> � MySQL, PostgreSQL, BigQuery</li>
+<li><strong>Power BI</strong> � DAX, Power Query, data modeling</li>
+<li><strong>Excel</strong> � PivotTables, lookup formulas, KPI reporting</li>
+<li><strong>Python</strong> � Pandas, Streamlit, Gemini API</li>
+</ul>
+<article>
+<h3>Education and training</h3>
+<p>MBA in Operations Management � Dr. D.Y. Patil Vidyapeeth, 2023</p>
+<p>B.Tech in Electrical Engineering � MAKAUT, 2017</p>
+<p>Data Analytics coursework and Advanced Excel internship � Ivy Professional School</p>
+</article>
+</div>
+</div>
+</section>
+<section id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title">Let's talk data.</h2>
+<p class="lead">I'm looking for Data Analyst and BI opportunities where I can connect reporting to business decisions.</p>
+<div class="actions">
+<a class="button primary" href="mailto:rahulroy83652@gmail.com">Email Rahul</a>
+<a class="button" href="https://www.linkedin.com/in/rahul-roy-1b53b7442">LinkedIn ?</a>
+<a class="button" href="https://github.com/rahulroy83652-star">GitHub ?</a>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap footer"><p>Rahul Roy � Kolkata, India</p><a href="#home">Back to top </a></div></footer>
+</body>
+</html>
